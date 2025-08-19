@@ -1,0 +1,14 @@
+[SddmGreeterTheme]
+Name=Win10-sddm-theme-random-wallpaper
+Description=Win10 sddm theme random wallpaper
+Author=pcegyszeregy
+Copyright=(c) 2025, pcegyszeregy
+License=gpl3.0
+Type=sddm-theme
+Version=0.1
+Website=https://pcegyszeregy.hu
+Screenshot=screenshot.png
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=Win10-sddm-theme-random-wallpaper
+Theme-API=2.0
